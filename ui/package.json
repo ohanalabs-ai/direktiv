@@ -151,7 +151,7 @@
     "postcss-nesting": "^13.0.1",
     "prettier-plugin-tailwindcss": "^0.6.9",
     "rollup-plugin-visualizer": "^6.0.5",
-    "storybook": "^9.1.10",
+    "storybook": "^9.1.21",
     "tailwindcss": "^3.4.15",
     "typescript": "^5.7.2",
     "vite": "^5.4.11",
